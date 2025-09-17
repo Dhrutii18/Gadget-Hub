@@ -62,7 +62,7 @@ if ($stmt->execute()) {
 $mode = "TEST"; //<------------ Change to TEST for test server, PROD for production
 
 // extract($_POST);
-  $secretKey = "cfsk_ma_test_6212cd74fa64ec04a46cc81513520fae_5181b7aa";
+  // $secretKey = "cfsk_ma_test_6212cd74fa64ec04a46cc81513520fae_5181b7aa";
   $orderId = $orderId.'_'.$order_id;
   $postData = array( 
   "appId" => $appId, 
